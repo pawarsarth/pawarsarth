@@ -1,110 +1,147 @@
-# Sarthak Pawar — Full Stack Developer
+<div align="center">
 
-> Building production-ready web applications with clean architecture, AI integration, and real user impact.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6C3CE1,A855F7,06B6D4&height=200&section=header&text=Sarthak%20Pawar&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20AI%20Integration%20%E2%80%A2%20Shipping%20Real%20Products&descAlignY=58&descSize=16&animation=fadeIn" />
 
-[LinkedIn](https://www.linkedin.com/in/sarthak-pawar-a9562427a/) &nbsp;|&nbsp; [Portfolio](https://portfolio-website-sarthak-pawar.vercel.app/) &nbsp;|&nbsp; [GitHub](https://github.com/pawarsarth) &nbsp;|&nbsp; pawar.sarthak24@gmail.com
-
----
-
-## What I Do
-
-I'm a Full Stack Developer with 1+ year of hands-on experience shipping web applications that handle real traffic, real payments, and real users. My work spans the entire stack — from crafting responsive UIs in Next.js to designing normalized database schemas and wiring up AI-powered backends using LangChain and the Gemini API.
-
-I don't just build CRUD apps. I build systems:
-
-- A **turf booking platform** that cuts average booking time from 10+ minutes to under 2 minutes using AI-powered natural language search and Razorpay-integrated subscriptions.
-- A **healthcare platform** with 5 REST API modules that reduced patient search time by 50% across doctor search, hospital finder, and appointment booking.
-- A **social networking app** serving 200+ registered users with real-time feeds, photo sharing, and CDN-backed media delivery.
+</div>
 
 ---
 
-## Tech Stack
+<div align="center">
 
-**Languages**
-TypeScript &nbsp;|&nbsp; JavaScript &nbsp;|&nbsp; Python &nbsp;|&nbsp; SQL &nbsp;|&nbsp; Java &nbsp;|&nbsp; C++
+![Profile Views](https://komarev.com/ghpvc/?username=pawarsarth&color=6C3CE1&style=for-the-badge&label=PROFILE+VIEWS)
+&nbsp;
+![GitHub followers](https://img.shields.io/github/followers/pawarsarth?style=for-the-badge&color=A855F7&labelColor=1a1a2e&label=FOLLOWERS)
 
-**Frontend**
-React.js &nbsp;|&nbsp; Next.js &nbsp;|&nbsp; Tailwind CSS &nbsp;|&nbsp; HTML &nbsp;|&nbsp; CSS
-
-**Backend**
-Node.js &nbsp;|&nbsp; Express.js &nbsp;|&nbsp; Django &nbsp;|&nbsp; Prisma ORM &nbsp;|&nbsp; Mongoose
-
-**Databases**
-PostgreSQL &nbsp;|&nbsp; MongoDB &nbsp;|&nbsp; MySQL &nbsp;|&nbsp; Redis &nbsp;|&nbsp; Pinecone Vector DB
-
-**AI / ML**
-LangChain &nbsp;|&nbsp; Gemini API &nbsp;|&nbsp; RAG Pipelines &nbsp;|&nbsp; AI Agents &nbsp;|&nbsp; Semantic Search &nbsp;|&nbsp; NLP
-
-**Infrastructure & Tools**
-Docker &nbsp;|&nbsp; Vercel &nbsp;|&nbsp; Render &nbsp;|&nbsp; CI/CD Pipelines &nbsp;|&nbsp; Turborepo &nbsp;|&nbsp; Git
-
-**Auth & Payments**
-Google OAuth 2.0 &nbsp;|&nbsp; Clerk &nbsp;|&nbsp; JWT &nbsp;|&nbsp; Razorpay
+</div>
 
 ---
 
-## Featured Projects
+<div align="center">
 
-### Turf Booking Platform
-**Next.js · Node.js · PostgreSQL · LangChain · Gemini API · Razorpay · Google OAuth 2.0**
+### Hi, I'm Sarthak Pawar
 
-A full-stack turf booking system built for real-world scale. Supports 100+ turf listings with real-time slot availability, AI-powered natural language search, and Razorpay payment integration with tiered subscription plans for owners.
+> *"Don't just learn the stack. Ship something with it."*
 
-- Reduced average booking time by 65% — from 10+ minutes to under 2 minutes
-- AI search agent converts plain-English queries into PostgreSQL lookups — 3x faster than dropdown filters
-- Admin dashboard with 3 role levels: admin, owner, user
-- Zero-downtime CI/CD deployments via Vercel with sub-100ms page loads
+**B.Tech Computer Science** &nbsp;|&nbsp; **Full Stack Developer** &nbsp;|&nbsp; **AI-Powered Apps Builder**
 
-Live: https://turf-booking-24.vercel.app
+</div>
 
 ---
 
-### Socially — Social Networking Platform
-**Next.js · Express.js · Prisma ORM · PostgreSQL · Clerk Auth · UploadThing · Vercel**
+<div align="center">
 
-A production-deployed social network with core features that matter — photo sharing, follow/unfollow, likes, comments, and a real-time feed. Built for performance with SSR and CDN-backed media.
+### Currently Building & Exploring
 
-- 200+ registered users with Clerk OAuth authentication
-- Sub-200ms TTFB with fully SEO-indexed public pages
-- CDN-backed image uploads via UploadThing — 40% faster media delivery
+![Full-Stack Dev](https://img.shields.io/badge/Full--Stack%20Dev-6C3CE1?style=for-the-badge)
+![AI Integration](https://img.shields.io/badge/AI%20Integration-A855F7?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-06B6D4?style=for-the-badge)
+![RAG Pipelines](https://img.shields.io/badge/RAG%20Pipelines-7C3AED?style=for-the-badge)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge)
+![Razorpay](https://img.shields.io/badge/Razorpay-02042B?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge)
+![MCP Servers](https://img.shields.io/badge/MCP%20Servers-6C3CE1?style=for-the-badge)
+![Microservices](https://img.shields.io/badge/Microservices-A855F7?style=for-the-badge)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-06B6D4?style=for-the-badge)
 
-Live: https://socially-clone-44ob.vercel.app
-
----
-
-### Medi AI — Healthcare Platform
-**React.js · Next.js · Express.js · MySQL**
-
-Built during internship at RB Tech Services. A full-stack healthcare web app covering 5 REST API modules: doctor search, hospital finder, medicine lookup, appointment booking, and user profiles.
-
-- Reduced average patient search time by 50%
-- 99% platform uptime in production
-- MySQL schema optimized with normalized tables and reindexed columns — 45% faster query execution
+</div>
 
 ---
 
-### Restaurant Management System
-**React.js · TypeScript · Tailwind CSS · Express.js · MongoDB**
+<div align="center">
 
-Full-stack restaurant ops platform with live order tracking, invoice generation, menu CRUD, and RBAC across 3 user roles (admin, staff, customer).
+### Tech Stack & Tools
 
-- Reduced manual order-handling effort by 40%
-- Accelerated staff task completion by 30%
-- Shipped 8 production features in a single internship cycle
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
+
+</div>
 
 ---
 
-## GitHub Stats
+<div align="center">
 
-![Sarthak's GitHub Stats](https://github-readme-stats.vercel.app/api?username=pawarsarth&show_icons=true&theme=radical&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pawarsarth&layout=compact&theme=radical&hide_border=true)
+### GitHub Stats
+
+<img src="https://github-readme-stats.vercel.app/api?username=pawarsarth&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A855F7&icon_color=06B6D4&text_color=ffffff&ring_color=6C3CE1" width="48%" />
+&nbsp;
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pawarsarth&layout=donut&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A855F7&text_color=ffffff" width="36%" />
+
+</div>
 
 ---
 
-## Currently Open To
+<div align="center">
 
-Full Stack Developer roles &nbsp;|&nbsp; Software Engineer positions &nbsp;|&nbsp; Freelance projects
+### Contribution Graph
 
-If you're building something ambitious and need a developer who ships clean, scalable code — let's talk.
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=pawarsarth&bg_color=0d1117&color=A855F7&line=6C3CE1&point=06B6D4&area=true&hide_border=true" width="95%" />
 
-**[View Portfolio](https://portfolio-website-sarthak-pawar.vercel.app/) &nbsp;|&nbsp; [Connect on LinkedIn](https://www.linkedin.com/in/sarthak-pawar-a9562427a/) &nbsp;|&nbsp; pawar.sarthak24@gmail.com**
+</div>
+
+---
+
+<div align="center">
+
+### Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pawarsarth/pawarsarth/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pawarsarth/pawarsarth/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/pawarsarth/pawarsarth/output/github-snake.svg" />
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+### Featured Projects
+
+| Project | What it does | Stack | Live |
+|---|---|---|---|
+| **Turf Booking Platform** | AI natural language search + Razorpay payments + 3-role admin dashboard. Reduced booking time by 65%. | Next.js, Node.js, PostgreSQL, LangChain, Gemini | [View Live](https://turf-booking-24.vercel.app) |
+| **Socially** | Social network with real-time feed, photo sharing, follow system. 200+ registered users. | Next.js, Prisma, PostgreSQL, Clerk Auth | [View Live](https://socially-clone-44ob.vercel.app) |
+| **Medi AI** | Healthcare platform with 5 REST API modules. Reduced patient search time by 50%. | React, Next.js, Express, MySQL | Internship @ RB Tech |
+| **Restaurant MS** | Live order tracking, invoice generation, RBAC for 3 roles. Reduced manual effort by 40%. | React, TypeScript, MongoDB | Internship @ RB Tech |
+
+</div>
+
+---
+
+<div align="center">
+
+### Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarthak-pawar-a9562427a/)
+&nbsp;
+[![Portfolio](https://img.shields.io/badge/Portfolio-6C3CE1?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-website-sarthak-pawar.vercel.app/)
+&nbsp;
+[![GitHub](https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pawarsarth)
+&nbsp;
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pawar.sarthak24@gmail.com)
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6C3CE1,A855F7,06B6D4&height=120&section=footer&animation=fadeIn" />
+
+</div>
